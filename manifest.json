@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Shorts to Long YouTube Redirector",
+  "version": "1.0",
+  "description": "Automatically converts YouTube Shorts URLs to normal watch URLs.",
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": ["*://www.youtube.com/shorts/*"],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
